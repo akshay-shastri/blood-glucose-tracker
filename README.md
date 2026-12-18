@@ -110,8 +110,8 @@ sweety-blood-glucose-tracker/
 
 #### 1. Clone the repository & install dependencies
 ```bash
-git clone https://github.com/<your-username>/sweety-blood-glucose-tracker.git
-cd sweety-blood-glucose-tracker
+git clone https://github.com/akshay-shastri/blood-glucose-tracker.git
+cd blood-glucose-tracker
 npm run install:all
 ```
 
