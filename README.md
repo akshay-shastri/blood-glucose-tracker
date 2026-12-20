@@ -237,14 +237,25 @@ What is covered:
 
 ---
 
-## Screenshots / Demo Video
+## Screenshots
 
-> Add your screenshots or 2–3 minute screen recording link here before submitting:
-> - Landing page / Auth modal
-> - Overview dashboard (4-slot tracker + form + chart)
-> - Validation error alerts
-> - Reports view (`15 Oct 2026` selected)
-> - Demo video: `<link-to-recording>`
+### Landing Page
+![Sweety Landing Page](screenshots/01-landing.png)
+
+### Authentication Modal
+![Login and Sign Up Modal](screenshots/02-auth-modal.png)
+
+### Overview Dashboard
+![Overview Dashboard](screenshots/03-overview-dashboard.png)
+
+### Validation Error Feedback
+![Reading Form Validation Error](screenshots/04-validation-error.png)
+
+### Clinical Reports & Trend Chart
+![Reports and Month-to-Date Trend Chart](screenshots/05-reports.png)
+
+### Reading History (Pagination & Filters)
+![Log History Table](screenshots/06-history.png)
 
 ---
 
